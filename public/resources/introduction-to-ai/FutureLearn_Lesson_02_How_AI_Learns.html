@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FutureLearn Academy | Lesson 02: How AI Learns</title>
+<style>
+:root{--navy:#14213d;--blue:#2563eb;--purple:#7047c8;--pale:#eef3ff;--ink:#20283a;--muted:#64748b;--green:#16845b}
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 Arial,sans-serif;color:var(--ink);background:#f5f7fc}
+header{background:linear-gradient(120deg,var(--navy),var(--purple));color:white;padding:30px 18px}
+.wrap{max-width:900px;margin:auto;padding:0 16px}header .eyebrow{letter-spacing:2px;font-size:12px;font-weight:bold;opacity:.85}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.12;margin:8px 0}header p{margin:8px 0;max-width:680px}
+main{padding:22px 0 50px}.panel,.lesson{background:white;border-radius:16px;padding:22px;margin:16px 0;box-shadow:0 4px 18px #14213d0d}
+.meta{display:flex;gap:10px;flex-wrap:wrap;color:#e8eaff;font-size:14px}.pill{background:#ffffff20;padding:5px 10px;border-radius:99px}
+h2{color:var(--navy);font-size:24px;margin-top:0}h3{color:var(--purple);margin-bottom:6px}
+.callout{background:var(--pale);border-left:4px solid var(--blue);padding:13px 16px;border-radius:8px;margin:14px 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0}
+.step{background:#edf2ff;border-radius:10px;padding:13px 8px;text-align:center;font-weight:bold;color:var(--navy)}
+.step small{display:block;font-weight:normal;color:var(--muted);font-size:12px}
+button{background:var(--blue);color:white;border:0;padding:11px 16px;border-radius:9px;font-weight:bold;cursor:pointer}
+button.secondary{background:#e8edfb;color:var(--navy)}button:disabled{opacity:.5}
+.question{padding:14px 0;border-bottom:1px solid #e8ebf2}.question label{display:block;margin:6px 0}
+.feedback{font-weight:bold;margin-top:8px}.good{color:var(--green)}.bad{color:#b42318}
+input[type=text]{padding:10px;border:1px solid #cbd5e1;border-radius:8px;width:min(100%,450px)}
+textarea{width:100%;min-height:95px;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font:inherit}
+footer{text-align:center;color:var(--muted);padding:20px;font-size:13px}
+@media(max-width:620px){.steps{grid-template-columns:repeat(2,1fr)}.panel,.lesson{padding:17px}}
+</style></head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">FUTURELEARN ACADEMY · AI MASTERY FOR STUDENTS</div>
+<h1>Lesson 02: How Does AI Learn?</h1>
+<p>From examples to patterns: discover how an AI system learns from data and uses what it has learned.</p>
+<div class="meta"><span class="pill">Self-paced lesson</span><span class="pill">About 30 minutes</span><span class="pill">Beginner level</span></div>
+</div></header>
+<main class="wrap">
+<section class="panel">
+<h2>Your learning mission</h2>
+<p>Imagine showing a computer hundreds of pictures of cats and dogs. After learning from examples, it may be able to classify a new picture. How does that happen? In this lesson, you will explore <b>data, patterns, training and models</b>.</p>
+<h3>By the end, you can:</h3>
+<ul><li>Explain what data means in AI.</li><li>Describe how examples help AI find patterns.</li><li>Explain training and an AI model in simple words.</li><li>Identify why good-quality and varied data matter.</li></ul>
+<div class="callout"><b>Before you begin:</b> You do not need to know programming. Read each section, try the activity, and complete the quiz.</div>
+</section>
+<section class="lesson"><h2>1. Data: the examples AI learns from</h2>
+<p><b>Data</b> means information. It can be numbers, words, pictures, sounds, videos or measurements. An AI system uses data to find useful patterns.</p>
+<p>Examples:</p><ul><li>A music app may use listening history and song information.</li><li>A photo app may use labelled images to organise pictures.</li><li>A weather model may use temperature, rainfall and wind measurements.</li></ul>
+<div class="callout"><b>Remember:</b> Data is not always a spreadsheet. A photograph, voice recording or sentence can also be data.</div>
+</section>
+<section class="lesson"><h2>2. Patterns: what repeats or connects?</h2>
+<p>A <b>pattern</b> is something that repeats or a relationship that can be noticed in examples. If many labelled pictures of cats contain whiskers, ears and certain face shapes, an AI system may learn that these features often appear in cat pictures.</p>
+<p>AI does not understand a picture exactly as a person does. It processes information represented in data and calculates patterns that can help it make a prediction or classification.</p>
+<div class="callout"><b>Think:</b> If you see dark clouds, you may predict rain. You use experience to notice a pattern. AI systems also use patterns in data, but through mathematical methods.</div>
+</section>
+<section class="lesson"><h2>3. Training: learning from examples</h2>
+<p><b>Training</b> is the process of giving an AI system data and using a learning method to adjust it so that it can perform a task.</p>
+<p>For a simple image-classification example:</p>
+<div class="steps"><div class="step">DATA<small>Many example images</small></div><div class="step">TRAINING<small>Find useful patterns</small></div><div class="step">MODEL<small>Learned system</small></div><div class="step">PREDICTION<small>Classify a new image</small></div></div>
+<p>During training, the system compares its output with the expected answer in a training process and adjusts internal values to reduce errors. The exact method depends on the type of AI.</p>
+</section>
+<section class="lesson"><h2>4. What is an AI model?</h2>
+<p>An <b>AI model</b> is the result of training: a system that has learned patterns from data and can use them to make predictions, classifications or generate outputs.</p>
+<p>Think of training as practice and the model as the learner after practice. When a new example is given, the trained model uses what it learned to produce an output. This is often called <b>inference</b>.</p>
+<div class="callout"><b>Important distinction:</b> Training is the learning process. A model is what is trained. Inference is using the trained model on new input.</div>
+</section>
+<section class="lesson"><h2>5. Why data quality matters</h2>
+<p>AI can make poor predictions when its training data is incomplete, inaccurate, outdated or unbalanced.</p>
+<ul><li><b>Too few examples:</b> the system may not see enough variety.</li><li><b>Incorrect labels:</b> it may learn from wrong answers.</li><li><b>Unbalanced examples:</b> some groups or situations may be under-represented.</li><li><b>Private information:</b> data must be collected and used responsibly, with privacy protected.</li></ul>
+<p>AI outputs should be checked, especially when decisions affect people. Human judgement and responsible data practices remain important.</p>
+</section>
+<section class="lesson"><h2>6. Try it: the human pattern detective</h2>
+<p>Look at these imaginary fruit records:</p>
+<table style="width:100%;border-collapse:collapse"><tr><th style="text-align:left;border-bottom:1px solid #ddd;padding:8px">Example</th><th style="text-align:left;border-bottom:1px solid #ddd;padding:8px">Colour</th><th style="text-align:left;border-bottom:1px solid #ddd;padding:8px">Shape</th><th style="text-align:left;border-bottom:1px solid #ddd;padding:8px">Label</th></tr>
+<tr><td style="padding:8px">A</td><td>Red</td><td>Round</td><td>Apple</td></tr><tr><td style="padding:8px">B</td><td>Red</td><td>Round</td><td>Apple</td></tr><tr><td style="padding:8px">C</td><td>Yellow</td><td>Long</td><td>Banana</td></tr><tr><td style="padding:8px">D</td><td>Yellow</td><td>Long</td><td>Banana</td></tr></table>
+<p><b>Your task:</b> Identify a pattern. Then imagine a new fruit that is yellow and long. What might the system predict? Is that prediction guaranteed to be correct?</p>
+<label for="activity">Write your observation:</label><textarea id="activity" placeholder="I notice that..."></textarea>
+</section>
+<section class="lesson"><h2>7. Quick knowledge check</h2>
+<p>Choose one answer for each question, then select Check answers.</p>
+<form id="quiz">
+<div class="question"><b>1. What is data in AI?</b><label><input type="radio" name="q1" value="a"> Only computer code</label><label><input type="radio" name="q1" value="b"> Information such as text, images, sound or numbers</label><label><input type="radio" name="q1" value="c"> Only internet websites</label></div>
+<div class="question"><b>2. What is a pattern?</b><label><input type="radio" name="q2" value="a"> A repeated feature or relationship in examples</label><label><input type="radio" name="q2" value="b"> A computer screen</label><label><input type="radio" name="q2" value="c"> A random guess</label></div>
+<div class="question"><b>3. What does training mean?</b><label><input type="radio" name="q3" value="a"> Switching off a computer</label><label><input type="radio" name="q3" value="b"> Printing data</label><label><input type="radio" name="q3" value="c"> Using data and a learning method to teach a system a task</label></div>
+<div class="question"><b>4. What is an AI model?</b><label><input type="radio" name="q4" value="a"> A photograph of a robot</label><label><input type="radio" name="q4" value="b"> A system trained to use learned patterns</label><label><input type="radio" name="q4" value="c"> A folder of unrelated files</label></div>
+<div class="question"><b>5. What is inference?</b><label><input type="radio" name="q5" value="a"> Using a trained model on new input</label><label><input type="radio" name="q5" value="b"> Collecting classroom attendance</label><label><input type="radio" name="q5" value="c"> Deleting the model</label></div>
+<div class="question"><b>6. Why can poor-quality data be a problem?</b><label><input type="radio" name="q6" value="a"> It always makes AI faster</label><label><input type="radio" name="q6" value="b"> It guarantees perfect answers</label><label><input type="radio" name="q6" value="c"> It can lead to inaccurate or unfair results</label></div>
+<div class="question"><b>7. Are AI predictions always correct?</b><label><input type="radio" name="q7" value="a"> Yes, always</label><label><input type="radio" name="q7" value="b"> No, predictions can be wrong</label><label><input type="radio" name="q7" value="c"> Only on weekends</label></div>
+<div class="question"><b>8. Which is a responsible practice?</b><label><input type="radio" name="q8" value="a"> Protect privacy and check important outputs</label><label><input type="radio" name="q8" value="b"> Share everyone's personal data</label><label><input type="radio" name="q8" value="c"> Trust every output without checking</label></div>
+<button type="button" onclick="checkQuiz()">Check answers</button> <button type="reset" class="secondary" onclick="document.getElementById('result').textContent=''">Try again</button>
+<div id="result" class="feedback" aria-live="polite"></div>
+</form></section>
+<section class="lesson"><h2>8. Your assignment</h2>
+<ol><li>Choose one familiar AI feature (for example, photo grouping, video recommendations or voice typing).</li><li>Write what kind of data it might use.</li><li>Describe one pattern it might learn.</li><li>Explain one reason its output could be incorrect.</li></ol>
+<label for="assignment">Draft your answer here (copy it into your notebook or submit it to your teacher):</label><textarea id="assignment" placeholder="AI feature: ...&#10;Possible data: ...&#10;Possible pattern: ...&#10;One limitation: ..."></textarea>
+<div class="callout"><b>Completion checklist</b><br><label><input type="checkbox" class="done"> I studied all six learning sections.</label><br><label><input type="checkbox" class="done"> I completed the pattern detective activity.</label><br><label><input type="checkbox" class="done"> I attempted all eight quiz questions.</label><br><label><input type="checkbox" class="done"> I completed the assignment.</label></div>
+<button onclick="saveProgress()">Save completion on this device</button> <span id="saved" class="feedback"></span>
+</section>
+<footer>FutureLearn Academy · Learn • Create • Connect • Grow<br>Lesson 02 · Student learning resource</footer>
+</main>
+<script>
+const key={q1:'b',q2:'a',q3:'c',q4:'b',q5:'a',q6:'c',q7:'b',q8:'a'};
+function checkQuiz(){let score=0,missing=0;for(const [q,a] of Object.entries(key)){const v=document.querySelector('input[name="'+q+'"]:checked');if(!v)missing++;else if(v.value===a)score++;}const r=document.getElementById('result');if(missing){r.className='feedback bad';r.textContent='Please answer all '+missing+' remaining question(s).';}else{r.className='feedback '+(score>=6?'good':'bad');r.textContent='Your score: '+score+'/8. '+(score>=6?'Well done! You have met the suggested 75% target.':'Review the lesson and try again.');}}
+function saveProgress(){const checks=[...document.querySelectorAll('.done')];const n=checks.filter(x=>x.checked).length;localStorage.setItem('fla_lesson02_checks',JSON.stringify(checks.map(x=>x.checked)));document.getElementById('saved').textContent='Saved on this device: '+n+'/4 completion items checked.';}
+try{const s=JSON.parse(localStorage.getItem('fla_lesson02_checks')||'[]');document.querySelectorAll('.done').forEach((x,i)=>x.checked=!!s[i]);}catch(e){}
+</script></body></html>

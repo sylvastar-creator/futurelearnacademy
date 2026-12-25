@@ -1,0 +1,1 @@
+export type { ExamResult } from "./result";

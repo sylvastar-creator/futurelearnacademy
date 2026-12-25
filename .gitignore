@@ -1,0 +1,43 @@
+node_modules
+.next
+.env
+.env.local
+.vercel
+coverage
+dist
+out
+*.log
+# Private credentials and environment files
+private/
+.env*
+!.env.example
+
+# Local backups and audit exports
+backup/
+*ProjectAudit.zip
+00_*.txt
+01_*.txt
+02_*.txt
+03_*.txt
+04_*.txt
+05_*.txt
+06_*.txt
+07_*.txt
+08_*.txt
+09_*.txt
+10_*.txt
+11_*.txt
+12_*.txt
+13_*.txt
+14_*.txt
+15_*.txt
+project_structure.txt
+structure.txt
+layouts.txt
+pages.txt
+routes.txt
+tsxfiles.txt
+*.tsbuildinfo
+course videos/
+public/videos/
+(
