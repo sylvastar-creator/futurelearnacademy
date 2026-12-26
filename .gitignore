@@ -41,3 +41,11 @@ tsxfiles.txt
 course videos/
 public/videos/
 (
+
+# Future Learn Academy local backups and temporary files
+backups/
+*.backup
+*.backup2
+scripts/audit-enrollment.cjs
+scripts/inspect-course.cjs
+components/student/New Text Document.txt
