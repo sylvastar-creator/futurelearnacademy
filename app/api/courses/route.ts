@@ -1,5 +1,5 @@
 ﻿import { NextResponse } from "next/server";
-import { adminDb } from "@/lib/firebaseAdmin";
+import { adminDb } from "@/lib/firebaseAdminDb";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -36,3 +36,4 @@ export async function GET() {
     );
   }
 }
+
